@@ -2,14 +2,13 @@ import React from "react";
 import { motion } from "framer-motion";
 import { Youtube, ArrowRight } from "lucide-react";
 
-// First two IDs are live uploads. Remaining four are still the YouTube placeholder.
 const VIDEOS = [
   { title: "The 1-Hour Content Stack", id: "tjHS3DzC5O8" },
   { title: "Multi Hire promo", id: "L3LlsFj2ULM" },
-  { title: "One Video a Week, Six Hours a Month", id: "M7lc1UVf-VE" },
-  { title: "Turning Views Into Inbound Enquiries", id: "M7lc1UVf-VE" },
-  { title: "Positioning for Coaches & Consultants", id: "M7lc1UVf-VE" },
-  { title: "Fuelling Your Pipeline", id: "M7lc1UVf-VE" },
+  { title: "Grok Bot Marketplace", id: "gNUjaEccVGk" },
+  { title: "NotebookLM for YouTube", id: "3Wb7Ks88gws" },
+  { title: "The 10-Second Trust Contract", id: "De1cdaZqZ38" },
+  { title: "The BIG YouTube Update No One is Talking About", id: "Tn2a7U26p9s" },
 ];
 
 export default function ToolSection() {
@@ -31,7 +30,7 @@ export default function ToolSection() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {VIDEOS.map((video, i) => (
             <motion.div
-              key={video.id + i}
+              key={video.id}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
