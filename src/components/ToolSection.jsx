@@ -3,10 +3,10 @@ import { motion } from "framer-motion";
 import { Youtube, ArrowRight } from "lucide-react";
 
 const VIDEOS = [
+  { title: "Why Buyers Shortlist You Before the Discovery Call", id: "dlVpdusga2Q" },
   { title: "The 1-Hour Content Stack", id: "tjHS3DzC5O8" },
   { title: "Multi Hire promo", id: "L3LlsFj2ULM" },
   { title: "Grok Bot Marketplace", id: "gNUjaEccVGk" },
-  { title: "NotebookLM for YouTube", id: "3Wb7Ks88gws" },
   { title: "The 10-Second Trust Contract", id: "De1cdaZqZ38" },
   { title: "The BIG YouTube Update No One is Talking About", id: "Tn2a7U26p9s" },
 ];
