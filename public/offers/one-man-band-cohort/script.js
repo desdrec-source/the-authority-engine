@@ -3,13 +3,13 @@
 
   var PLAN = {
     webinar: {
-      name: "Webinar-day payment",
+      name: "Launch price",
       total: "$1,497",
       note: "$1,497",
       url: "https://buy.stripe.com/fZu00k89t9HU7cPalXe7m02"
     },
     single: {
-      name: "Single payment",
+      name: "The price",
       total: "$1,997",
       note: "$1,997",
       url: "https://buy.stripe.com/5kQ4gA0H14nA0Ordy9e7m03"
@@ -58,10 +58,6 @@
 
   function applyCutoff() {
     var open = webinarOpen();
-    document.querySelectorAll('[data-plan="webinar"]').forEach(function (el) {
-      el.hidden = !open;
-      if (!open) el.classList.remove("active");
-    });
     document.querySelectorAll("[data-webinar-only]").forEach(function (el) {
       el.hidden = !open;
     });
@@ -70,48 +66,14 @@
     });
     var priceEl = document.getElementById("offer-price");
     if (priceEl) priceEl.textContent = open ? "$1,497" : "$1,997";
-    if (!open) {
-      document.querySelectorAll(".pay-toggle").forEach(function (toggle) {
-        var webinar = toggle.querySelector('[data-plan="webinar"]');
-        var single = toggle.querySelector('[data-plan="single"]');
-        if (webinar && webinar.classList.contains("active") && single) {
-          webinar.classList.remove("active");
-          single.classList.add("active");
-        }
-        if (!toggle.querySelector(".pay-opt.active") && single) {
-          single.classList.add("active");
-        }
-      });
-    }
-    refreshPlanPicker();
   }
 
-  function refreshPlanPicker() {
-    document.querySelectorAll(".pay-toggle").forEach(function (toggle) {
-      var visible = 0;
-      toggle.querySelectorAll(".pay-opt").forEach(function (opt) {
-        if (!opt.hidden) visible += 1;
-      });
-      var wrap = toggle.parentNode;
-      var simple = wrap ? wrap.querySelector(".pay-simple") : null;
-      var label = wrap ? wrap.querySelector(".pay-choose-label") : null;
-      var oneOnly = visible <= 1;
-      toggle.hidden = oneOnly;
-      if (simple) simple.hidden = !oneOnly;
-      if (label) label.hidden = oneOnly;
-    });
+  function activePlan() {
+    return webinarOpen() ? PLAN.webinar : PLAN.single;
   }
 
-  function activePlan(root) {
-    var planBtn = (root && root.querySelector(".pay-opt.active")) || document.querySelector(".pay-opt.active");
-    var key = planBtn ? planBtn.getAttribute("data-plan") : (webinarOpen() ? "webinar" : "single");
-    if (key === "webinar" && !webinarOpen()) key = "single";
-    return PLAN[key] || PLAN.single;
-  }
-
-  function updateTotal(scope) {
-    var root = scope || document;
-    var plan = activePlan(root);
+  function updateTotal() {
+    var plan = activePlan();
     function set(id, text) {
       var el = document.getElementById(id);
       if (el) el.textContent = text;
@@ -130,19 +92,6 @@
   }
 
   applyCutoff();
-
-  var toggles = document.querySelectorAll(".pay-toggle");
-  toggles.forEach(function (toggle) {
-    var opts = toggle.querySelectorAll(".pay-opt");
-    opts.forEach(function (opt) {
-      opt.addEventListener("click", function () {
-        if (opt.hidden || opt.getAttribute("data-plan") === "webinar" && !webinarOpen()) return;
-        opts.forEach(function (o) { o.classList.remove("active"); });
-        opt.classList.add("active");
-        updateTotal(toggle.closest("form") || toggle.closest(".modal") || document);
-      });
-    });
-  });
   updateTotal();
 
   var bar = document.querySelector(".sticky-bar");
