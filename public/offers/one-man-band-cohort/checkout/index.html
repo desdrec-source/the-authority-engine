@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout, One Man Band January 2027 cohort</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body class="is-checkout">
+  <form class="checkout-page" action="#" method="post">
+    <div class="modal" role="dialog" aria-labelledby="checkout-title">
+      <a class="modal-close" href="../#pricing" data-close-checkout aria-label="Close checkout">&times;</a>
+      <div class="checkout-left">
+        <p class="field-label">Contact information</p>
+        <div class="row">
+          <input class="field" type="text" placeholder="First name *" autocomplete="given-name">
+          <input class="field" type="text" placeholder="Last name *" autocomplete="family-name">
+        </div>
+        <div style="height:12px"></div>
+        <input class="field" type="email" placeholder="Email address *" autocomplete="email">
+        <div style="height:12px"></div>
+        <input class="field" type="tel" placeholder="Phone number (optional)" autocomplete="tel">
+
+        <p class="field-label">Billing info</p>
+        <input class="field" type="text" placeholder="Street *" autocomplete="street-address">
+        <div style="height:12px"></div>
+        <div class="row">
+          <input class="field" type="text" placeholder="Country *" autocomplete="country-name">
+          <input class="field" type="text" placeholder="State or county">
+        </div>
+        <div style="height:12px"></div>
+        <div class="row">
+          <input class="field" type="text" placeholder="City *" autocomplete="address-level2">
+          <input class="field" type="text" placeholder="Postcode or zip *">
+        </div>
+
+        <p class="field-label pay-choose-label">Choose how to pay</p>
+        <div class="pay-toggle">
+          <button type="button" class="pay-opt active" data-plan="webinar" data-label="$1,497">
+            <span>Webinar-day payment of</span>
+            <strong>$1,497</strong>
+          </button>
+          <button type="button" class="pay-opt" data-plan="single" data-label="$1,997">
+            <span>Single payment of</span>
+            <strong>$1,997</strong>
+          </button>
+        </div>
+        <div class="pay-simple" hidden>
+          <span>Single payment of</span>
+          <strong>$1,997</strong>
+        </div>
+        <p class="fine" style="margin-top:8px"><span data-webinar-only>The $1,497 webinar price is available until 8:00am UK on Thursday 7 January 2027. After that, the price is $1,997 and the cart stays open. </span><span data-after-cutoff hidden>The $1,497 webinar price has now ended. The price is $1,997, and the cart stays open. </span>Paid in US dollars through Stripe. No coupon. The pay button opens Stripe and takes a real payment.</p>
+
+        <div class="cards-row">
+          <p class="field-label" style="margin:0">Payment</p>
+          <p class="card-logos">You'll enter your details and card on Stripe's payment page</p>
+        </div>
+
+        <a class="btn js-pay-link" href="https://buy.stripe.com/fZu00k89t9HU7cPalXe7m02">Join the January cohort <span class="arrow">&rarr;</span></a>
+        <div class="checkout-g">
+          <h3>Do the work, risk-free</h3>
+          <p>Do the work and it's risk-free. If you complete the Week 0 and Week 1 tasks and decide the cohort isn't for you, email <a href="mailto:hello@outsourcemycontent.com">hello@outsourcemycontent.com</a> by the end of Week 1. Include a link to or screenshot of your completed tasks (your first bot set up and one real job run through it), and a line on why it didn't work for you. We'll refund you in full.</p>
+        </div>
+      </div>
+      <aside class="checkout-right summary">
+        <h3 id="checkout-title">One Man Band, January 2027 cohort</h3>
+        <ul>
+          <li>Your AI Workforce classroom, four weeks of lessons in order</li>
+          <li>Week 0 prep, a first hire, and weekly live calls on Zoom, with the replay in the classroom</li>
+          <li>The habit the course is built on: the bot drafts, you decide</li>
+          <li>Two one-to-one calls with Des, if you buy on the 17 December call</li>
+          <li>AI Video Motion community for the year, if you buy on the 17 December call</li>
+          <li><a href="https://www.skool.com/youtube-for-skool-6875/about">YouTube for Skool community</a> for the year, if you buy on the 17 December call</li>
+        </ul>
+        <p class="fine">The $1,497 price is available until 8:00am UK on Thursday 7 January 2027. After that, the price is $1,997 and the cart stays open. The cohort is planned to start on 13 January 2027.</p>
+        <div class="line">
+          <span id="summary-plan">Webinar-day payment</span>
+          <span id="summary-amount">$1,497</span>
+        </div>
+        <div class="line">
+          <span>Subtotal</span>
+          <span id="subtotal-amount">$1,497</span>
+        </div>
+        <div class="total">
+          <span>Total</span>
+          <strong id="total-amount">$1,497</strong>
+        </div>
+        <p class="fine" style="margin-top:12px">These are the live prices. The pay button opens Stripe and takes a real payment.</p>
+      </aside>
+    </div>
+  </form>
+  <script src="../script.js"></script>
+</body>
+</html>
