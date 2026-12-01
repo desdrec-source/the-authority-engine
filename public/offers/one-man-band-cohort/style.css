@@ -1069,7 +1069,7 @@ body.is-checkout .footer {
 
 /* Mobile */
 @media (max-width: 800px) {
-  :root { --banner-h: 0px; --nav-h: 68px; }
+  :root { --banner-h: 0px; --nav-h: 68px; --sticky-h: 148px; }
   body { font-size: 18px; }
   .band, .hero { padding: 56px 16px; }
   .nav-inner { padding: 0 16px; }
