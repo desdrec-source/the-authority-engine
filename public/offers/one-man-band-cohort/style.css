@@ -46,7 +46,7 @@
   --mid: 880px;
   --wide: 1080px;
   --max: 1240px;
-  --nav-h: 72px;
+  --nav-h: 80px;
   --banner-h: 0px;
   --sticky-h: 64px;
   --font-display: "Space Grotesk", system-ui, sans-serif;
@@ -868,10 +868,19 @@ h1 em, h2 em, .h1 em, .h2 em, .h3 em, h3 em {
   margin: 0 12px;
   padding: 28px 40px 32px;
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   gap: 24px;
   font-size: 13px;
   line-height: 1.6;
+}
+.footer-disclaimer {
+  flex: 1 1 100%;
+  margin: 4px 0 0;
+  max-width: none;
+  color: #A8A8A8;
+  font-size: 12px;
+  line-height: 1.55;
 }
 .footer a { color: #C8C8C8; }
 .footer a:hover { color: #fff; }
@@ -911,10 +920,18 @@ h1 em, h2 em, .h1 em, .h2 em, .h3 em, h3 em {
 body.is-checkout {
   background: #0B0B0B;
   padding-top: calc(var(--banner-h) + 24px);
-  padding-bottom: 40px;
+  padding-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
 }
 body.is-checkout .nav,
 body.is-checkout .sticky-bar { display: none; }
+body.is-checkout .checkout-page { min-height: 0; flex: 1 0 auto; }
+body.is-checkout .footer {
+  flex: 0 0 auto;
+  margin: 0 12px;
+}
 
 .modal-backdrop {
   display: none;
@@ -1052,7 +1069,7 @@ body.is-checkout .sticky-bar { display: none; }
 
 /* Mobile */
 @media (max-width: 800px) {
-  :root { --banner-h: 0px; --nav-h: 64px; }
+  :root { --banner-h: 0px; --nav-h: 68px; }
   body { font-size: 18px; }
   .band, .hero { padding: 56px 16px; }
   .nav-inner { padding: 0 16px; }
@@ -1142,9 +1159,9 @@ body.is-checkout .sticky-bar { display: none; }
 /* Draft-page additions */
 .logo { flex-direction: row; align-items: center; gap: 12px; }
 .logo img {
-  height: 44px;
+  height: 56px;
   width: auto;
-  max-width: 220px;
+  max-width: 260px;
   border-radius: 8px;
   background: #1E2D42;
 }
@@ -1257,7 +1274,8 @@ body.is-checkout .sticky-bar { display: none; }
 .logo-sub { text-transform: none; letter-spacing: 0.02em; }
 
 @media (max-width: 800px) {
-  .logo img { height: 34px; max-width: 150px; }
+  .logo img { height: 46px; max-width: 200px; }
+  .logo-text { display: none; }
   .vsl-video.solo, .vsl-video.solo img { min-height: 240px; }
   .ph-slots { padding-top: 24px; }
 }
