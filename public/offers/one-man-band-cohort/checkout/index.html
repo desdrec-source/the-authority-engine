@@ -34,22 +34,14 @@
           <input class="field" type="text" placeholder="Postcode or zip *">
         </div>
 
-        <p class="field-label pay-choose-label">Choose how to pay</p>
-        <div class="pay-toggle">
-          <button type="button" class="pay-opt active" data-plan="webinar" data-label="$1,497">
-            <span>Webinar-day payment of</span>
-            <strong>$1,497</strong>
-          </button>
-          <button type="button" class="pay-opt" data-plan="single" data-label="$1,997">
-            <span>Single payment of</span>
-            <strong>$1,997</strong>
-          </button>
+        <div class="pay-simple" data-webinar-only>
+          <span>Launch price</span>
+          <strong>$1,497</strong>
         </div>
-        <div class="pay-simple" hidden>
-          <span>Single payment of</span>
+        <div class="pay-simple" data-after-cutoff hidden>
           <strong>$1,997</strong>
         </div>
-        <p class="fine" style="margin-top:8px"><span data-webinar-only>The $1,497 webinar price is available until 8:00am UK on Thursday 7 January 2027. After that, the price is $1,997 and the cart stays open. </span><span data-after-cutoff hidden>The $1,497 webinar price has now ended. The price is $1,997, and the cart stays open. </span>Paid in US dollars through Stripe. No coupon. The pay button opens Stripe and takes a real payment.</p>
+        <p class="fine" style="margin-top:8px"><span data-webinar-only>The $1,497 launch price is available until 8:00am UK on Thursday 7 January 2027. </span>Paid in US dollars through Stripe. No coupon. The pay button opens Stripe and takes a real payment.</p>
 
         <div class="cards-row">
           <p class="field-label" style="margin:0">Payment</p>
@@ -72,9 +64,9 @@
           <li>AI Video Motion community for the year, if you buy on the 17 December call</li>
           <li><a href="https://www.skool.com/youtube-for-skool-6875/about">YouTube for Skool community</a> for the year, if you buy on the 17 December call</li>
         </ul>
-        <p class="fine">The $1,497 price is available until 8:00am UK on Thursday 7 January 2027. After that, the price is $1,997 and the cart stays open. The cohort is planned to start on 13 January 2027.</p>
+        <p class="fine"><span data-webinar-only>The $1,497 launch price is available until 8:00am UK on Thursday 7 January 2027. </span>The cohort is planned to start on 13 January 2027.</p>
         <div class="line">
-          <span id="summary-plan">Webinar-day payment</span>
+          <span id="summary-plan">Launch price</span>
           <span id="summary-amount">$1,497</span>
         </div>
         <div class="line">
@@ -85,7 +77,7 @@
           <span>Total</span>
           <strong id="total-amount">$1,497</strong>
         </div>
-        <p class="fine" style="margin-top:12px">These are the live prices. The pay button opens Stripe and takes a real payment.</p>
+        <p class="fine" style="margin-top:12px">This is the live price. The pay button opens Stripe and takes a real payment.</p>
       </aside>
     </div>
   </form>
