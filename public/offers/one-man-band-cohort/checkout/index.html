@@ -5,6 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Checkout, One Man Band January 2027 cohort</title>
   <link rel="stylesheet" href="/offers/one-man-band-cohort/style.css">
+  <style>
+    [data-before-call][hidden],
+    [data-call-price][hidden],
+    [data-after-deadline][hidden],
+    [data-standard-price][hidden],
+    [data-bonus-window][hidden] { display: none !important; }
+  </style>
 </head>
 <body class="is-checkout">
   <form class="checkout-page" action="#" method="post">
@@ -35,39 +42,43 @@
         </div>
 
         <p class="field-label pay-choose-label">Choose how to pay</p>
-        <div class="pay-simple" data-webinar-only>
-          <span>Launch price</span>
+        <div class="pay-simple" data-standard-price>
+          <span>4-week taster</span>
           <strong>$1,497</strong>
         </div>
-        <div class="pay-simple" data-after-cutoff hidden>
-          <strong>$1,997</strong>
+        <div class="pay-simple" data-call-price hidden>
+          <span>4-week taster</span>
+          <strong>$997</strong>
         </div>
-        <p class="fine" style="margin-top:8px"><span data-webinar-only>The $1,497 launch price is available until 8:00am UK on Thursday 7 January 2027. </span>Paid in US dollars through Stripe. No coupon. The pay button opens Stripe and takes a real payment.</p>
+        <p class="fine" style="margin-top:8px"><span data-before-call>The 4-week taster is $1,497. </span><span data-call-price hidden>The 4-week taster is $997 until 8:00am UK on Thursday 7 January 2027, then $1,497. </span><span data-after-deadline hidden>The 4-week taster is $1,497 until the cohort starts on 13 January 2027. </span>Paid in US dollars through Stripe, as one payment. No coupon. The pay button opens Stripe and takes a real payment.</p>
 
         <div class="cards-row">
           <p class="field-label" style="margin:0">Payment</p>
           <p class="card-logos">You'll enter your details and card on Stripe's payment page</p>
         </div>
 
-        <a class="btn js-pay-link" href="https://buy.stripe.com/fZu00k89t9HU7cPalXe7m02">Join the January cohort <span class="arrow">&rarr;</span></a>
+        <a class="btn js-pay-link" href="https://buy.stripe.com/9B6dRagFZf2e54H1Pre7m08">Join the January cohort <span class="arrow">&rarr;</span></a>
+        <p class="fine" style="margin-top:12px">If you want to add the extra 4 weeks, use <a href="https://buy.stripe.com/eVqbJ289t4nA1Sv3Xze7m07">Join the extra 4 weeks</a>.</p>
         <div class="checkout-g">
           <h3>Do the work, risk-free</h3>
-          <p>Do the work and it's risk-free. If you complete the Week 0 and Week 1 tasks and decide the cohort isn't for you, email <a href="mailto:hello@outsourcemycontent.com">hello@outsourcemycontent.com</a> by the end of Week 1. Include a link to or screenshot of your completed tasks (your first bot set up and one real job run through it), and a line on why it didn't work for you. We'll refund you in full.</p>
+          <p>Do the day 1 scorecard and give your first two hires their week 1 quick wins. If it isn't for you, ask for a refund within 7 days of the end of week 2. To ask, email <a href="mailto:hello@outsourcemycontent.com">hello@outsourcemycontent.com</a>.</p>
         </div>
       </div>
       <aside class="checkout-right summary">
         <h3 id="checkout-title">One Man Band, January 2027 cohort</h3>
         <ul>
-          <li>Your AI Workforce classroom, four weeks of lessons in order</li>
-          <li>Week 0 prep, a first hire, and weekly live calls on Zoom, with the replay in the classroom</li>
-          <li>The habit the course is built on: the bot drafts, you decide</li>
-          <li>Two one-to-one calls with Des, if you buy on the 17 December call</li>
-          <li>AI Video Motion community for the year, if you buy on the 17 December call</li>
-          <li><a href="https://www.skool.com/youtube-for-skool-6875/about">YouTube for Skool community</a> for the year, if you buy on the 17 December call</li>
+          <li>A 4-week taster of The Team of One Method</li>
+          <li>A weekly teaching call and a weekly work call, live on Zoom</li>
+          <li>The Revenue Accelerator community and its private classes</li>
+          <li>A group of ten at most</li>
+          <li>Optional extra 4 weeks for $997</li>
+          <li data-bonus-window hidden>Two one-to-one calls with Des, if you buy on the 17 December call</li>
+          <li data-bonus-window hidden>AI Video Motion community for the year, if you buy on the 17 December call</li>
+          <li data-bonus-window hidden><a href="https://www.skool.com/youtube-for-skool-6875/about">YouTube for Skool community</a> for the year, if you buy on the 17 December call</li>
         </ul>
-        <p class="fine"><span data-webinar-only>The $1,497 launch price is available until 8:00am UK on Thursday 7 January 2027. </span>The cohort is planned to start on 13 January 2027.</p>
+        <p class="fine"><span data-before-call>The 4-week taster is $1,497. </span><span data-call-price hidden>The 4-week taster is $997 until 8:00am UK on Thursday 7 January 2027, then $1,497. </span><span data-after-deadline hidden>The 4-week taster is $1,497 until the cohort starts on 13 January 2027. </span>The cohort starts on 13 January 2027.</p>
         <div class="line">
-          <span id="summary-plan">Launch price</span>
+          <span id="summary-plan">4-week taster</span>
           <span id="summary-amount">$1,497</span>
         </div>
         <div class="line">
