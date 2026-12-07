@@ -489,6 +489,21 @@ h1 em, h2 em, .h1 em, .h2 em, .h3 em, h3 em {
 .photo img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 4/5; }
 .photo.wide img { aspect-ratio: 5/4; }
 
+/* Native-size headshot: the source is 200x200, so do not stretch it to the 4:5 column */
+.story-row.with-headshot { grid-template-columns: 1fr auto; }
+.photo.headshot {
+  width: 200px;
+  border-radius: 20px;
+  background: #fff;
+}
+.photo.headshot img {
+  width: 200px;
+  height: 200px;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  max-height: none;
+}
+
 /* Results */
 .results-panel {
   background: var(--black);
@@ -1087,6 +1102,9 @@ body.is-checkout .footer {
   .vsl { min-height: 0; }
   .photo img { aspect-ratio: 4/5; max-height: 420px; object-fit: cover; }
   .photo.wide img { aspect-ratio: 5/4; max-height: none; }
+  .story-row.with-headshot { grid-template-columns: 1fr; }
+  .photo.headshot { justify-self: center; }
+  .photo.headshot img { width: 200px; height: 200px; aspect-ratio: 1 / 1; max-height: none; object-fit: contain; }
   .results-panel { padding: 56px 18px 36px; border-radius: 24px; }
   :root { --banner-h: 0px; }
   .price-box { padding: 28px 20px 24px; }
