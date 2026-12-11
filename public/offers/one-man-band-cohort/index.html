@@ -13,19 +13,6 @@
     [data-bonus-window][hidden],
     [data-tl-slot][hidden] { display: none !important; }
   </style>
-  <script>
-    /* PREVIEW ONLY, remove before any merge. Adding ?now=2026-12-17T20:30:00Z to the preview address
-       makes the whole page behave as if it were that moment, so every date state can be reviewed. */
-    (function () {
-      var m = /[?&]now=([^&]+)/.exec(location.search);
-      if (!m) return;
-      var fake = Date.parse(decodeURIComponent(m[1]));
-      if (isNaN(fake)) return;
-      var offset = fake - Date.now();
-      var realNow = Date.now;
-      Date.now = function () { return realNow() + offset; };
-    })();
-  </script>
 </head>
 <body>
   <header class="nav">
@@ -58,9 +45,8 @@
       </div>
     </header>
 
-    <section class="band band-cream band-tight shadow-new" id="timeline" data-track-section="Launch timeline">
+    <section class="band band-cream band-tight" id="timeline" data-track-section="Launch timeline">
       <div class="wrap center">
-        <span class="shadow-tag">Shadow preview: new section</span>
         <h2>From the call to <em>day one</em></h2>
         <p class="subhead">Three dates, in order</p>
       </div>
@@ -308,9 +294,8 @@
       </div>
     </section>
 
-    <section class="band band-tint shadow-new" data-track-section="Receipt">
+    <section class="band band-tint" data-track-section="Receipt">
       <div class="wrap center">
-        <span class="shadow-tag">Shadow preview: new section</span>
         <h2>What you get, <em>line by line</em></h2>
         <p class="subhead">Everything in the 4-week taster</p>
       </div>
@@ -349,9 +334,8 @@
       </div>
     </section>
 
-    <section class="band band-cream shadow-new" id="what-happens" data-track-section="What happens when you join">
+    <section class="band band-cream" id="what-happens" data-track-section="What happens when you join">
       <div class="wrap center">
-        <span class="shadow-tag">Shadow preview: new section</span>
         <h2>What happens <em>when you join</em></h2>
         <p class="subhead">From paying today to the end of week 4</p>
       </div>
@@ -359,7 +343,7 @@
         <li class="tl-step">
           <div class="tl-when">Today</div>
           <h3>You pay</h3>
-          <p>You pay through Stripe, in US dollars, as one payment. <span class="shadow-todo">[DES TO CONFIRM: what arrives straight after paying, for example a welcome email and community access]</span></p>
+          <p>You pay through Stripe, in US dollars, as one payment. Straight after paying, you receive a confirmation and welcome email. It tells you to look out for the call dates, and that all calls will be recorded. Within a few hours, you are registered into the Revenue Accelerator community.</p>
         </li>
         <li class="tl-step">
           <div class="tl-when">Wednesday 13 January 2027</div>
@@ -425,9 +409,8 @@
       </div>
     </section>
 
-    <section class="band band-tint shadow-new" id="attention" data-track-section="Personal attention">
+    <section class="band band-tint" id="attention" data-track-section="Personal attention">
       <div class="wrap center">
-        <span class="shadow-tag">Shadow preview: new section</span>
         <h2>How much of me <em>you get</em></h2>
         <p class="subhead">Ten members at most, so your work is looked at</p>
       </div>
@@ -436,17 +419,17 @@
           <article class="card">
             <div class="icon-ph">01</div>
             <h3>Two live calls a week</h3>
-            <p>A 60-minute teaching call and a 60-minute work call, for 4 weeks. <span class="shadow-todo">[DES TO CONFIRM: call days and times]</span></p>
+            <p>A 60-minute teaching call and a 60-minute work call, for 4 weeks. Call dates to be confirmed, and all calls will be recorded.</p>
           </article>
           <article class="card">
             <div class="icon-ph">02</div>
             <h3>Your work is looked at</h3>
-            <p>On the work call you bring what you have done in your own business, and I work through it with you. <span class="shadow-todo">[DES TO CONFIRM: how many people you review on each work call]</span></p>
+            <p>On the work call you bring what you have done in your own business, and I work through it with you. I review all members' bots on the call.</p>
           </article>
           <article class="card">
             <div class="icon-ph">03</div>
             <h3>Replies between calls</h3>
-            <p>I reply in the Revenue Accelerator community on set days. <span class="shadow-todo">[DES TO CONFIRM: which days you reply]</span></p>
+            <p>I reply every day in the Revenue Accelerator community.</p>
           </article>
         </div>
       </div>
@@ -483,9 +466,8 @@
       </div>
     </section>
 
-    <section class="band band-cream shadow-new" id="promise" data-track-section="Promise">
+    <section class="band band-cream" id="promise" data-track-section="Promise">
       <div class="wrap center">
-        <span class="shadow-tag">Shadow preview: new section</span>
         <h2>What I promise, and <em>what I can't</em></h2>
       </div>
       <div class="who-card">
@@ -511,9 +493,8 @@
       </div>
     </section>
 
-    <section class="band band-tint band-tight shadow-new" id="why-same-day" data-track-section="Why everyone starts together">
+    <section class="band band-tint band-tight" id="why-same-day" data-track-section="Why everyone starts together">
       <div class="wrap-prose">
-        <span class="shadow-tag">Shadow preview: new section</span>
         <h2 class="center">Why everyone starts <em>together</em></h2>
         <div class="prose" style="margin-top:28px">
           <p>The cohort starts on Wednesday 13 January 2027, and everyone begins on the same day. Each week builds on the one before, so nobody joins halfway and falls behind, and every work call has the whole group on the same step. That is why the cart stays open until the start, and not after it.</p>
@@ -595,27 +576,27 @@
           <summary>I'm not technical</summary>
           <p>You do not need to be. If you can explain a job to a person, such as research, content or admin, you can brief a bot for it.</p>
         </details>
-        <details class="shadow-faq">
+        <details>
           <summary>Are there any costs after I join?</summary>
           <p>The price covers the cohort, not the AI tools, so you will need your own accounts for the tools you use. The method works with whatever assistant you already use, and I will not ask you to install a stack of new tools. The extra 4 weeks is optional, and you decide at the end of week 4.</p>
         </details>
-        <details class="shadow-faq">
+        <details>
           <summary>I tried AI and got generic answers</summary>
           <p>That usually happens when AI is used as a chat window, with a fresh question each time and no real job to do. Here you build a team with a business brief, give each member a named job, and check their work.</p>
         </details>
-        <details class="shadow-faq">
+        <details>
           <summary>My business is not like the others in the group</summary>
           <p>That is expected. Ten members will have different businesses, so each person picks the areas that matter to them. On the work calls we use your own business, not a template.</p>
         </details>
-        <details class="shadow-faq">
+        <details>
           <summary>I'm just starting out. Is this for me?</summary>
           <p>Yes. In step 2 you take a short fork. If you are starting out, you write the offer for the business you want to build. If you already have a business, you test your current offer and fix the weakest part. After that, everyone follows the same path.</p>
         </details>
-        <details class="shadow-faq">
+        <details>
           <summary>What is the Team Scorecard?</summary>
           <p>It is a simple score for each seat on your org chart. You score on day 1 and again on day 28. It shows your three biggest gaps and a build order, and it is your proof that you did the work.</p>
         </details>
-        <details class="shadow-faq">
+        <details>
           <summary>Why does everyone start on the same day?</summary>
           <p>Each week builds on the one before. Starting together means nobody falls behind, and every work call has the whole group on the same step.</p>
         </details>

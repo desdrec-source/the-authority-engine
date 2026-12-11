@@ -1411,47 +1411,7 @@ body.is-thanks .sticky-bar { display: none; }
 .pay-simple span { font-size: 13px; color: #C8C8C8; }
 
 
-/* ===== Shadow preview additions (launch timeline, receipt, promise, journey, attention) ===== */
-.shadow-tag {
-  display: inline-block;
-  font-family: var(--font-display);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  background: #FFE45C;
-  color: var(--black);
-  border-radius: 4px;
-  padding: 2px 8px;
-  margin-bottom: 14px;
-}
-.shadow-todo {
-  background: #FFE45C;
-  color: var(--black);
-  font-weight: 700;
-  font-size: 0.92em;
-  line-height: 1.5;
-  padding: 1px 6px;
-  border-radius: 4px;
-  border: 1px dashed #B58900;
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
-}
-.shadow-faq summary::before {
-  content: "New";
-  flex: none;
-  font-family: var(--font-display);
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  background: #FFE45C;
-  border-radius: 4px;
-  padding: 1px 6px;
-  order: 2;
-}
-.shadow-faq summary::after { order: 3; }
-
+/* ===== New sections (launch timeline, receipt, promise, journey, attention) ===== */
 /* Vertical timeline, used for the launch dates and for what happens when you join */
 .tl {
   list-style: none;
