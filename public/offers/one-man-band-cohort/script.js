@@ -133,6 +133,31 @@
   applyOfferState();
   updateTotal();
 
+  // Launch timeline "you are here" marker. It reads the same constants as the price logic
+  // and does not touch the price, the links or the bonus window.
+  // The cohort starts on Wednesday 13 January 2027.
+  var COHORT_START = Date.parse("2027-01-13T00:00:00Z");
+
+  function timelineSlot() {
+    var t = now();
+    if (t < CALL_START) return 0;
+    if (t < PRICE_RETURN) return 1;
+    if (t < COHORT_START) return 2;
+    return 3;
+  }
+
+  function updateTimeline() {
+    var slot = timelineSlot();
+    document.querySelectorAll("[data-tl-slot]").forEach(function (el) {
+      el.hidden = Number(el.getAttribute("data-tl-slot")) !== slot;
+    });
+    document.querySelectorAll("[data-tl-step]").forEach(function (el) {
+      var n = Number(el.getAttribute("data-tl-step"));
+      el.classList.toggle("tl-past", slot >= n);
+    });
+  }
+  updateTimeline();
+
   var bar = document.querySelector(".sticky-bar");
   function updateBar() {
     if (!bar) return;

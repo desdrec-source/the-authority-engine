@@ -10,7 +10,8 @@
     [data-call-price][hidden],
     [data-after-deadline][hidden],
     [data-standard-price][hidden],
-    [data-bonus-window][hidden] { display: none !important; }
+    [data-bonus-window][hidden],
+    [data-tl-slot][hidden] { display: none !important; }
   </style>
 </head>
 <body>
@@ -43,6 +44,34 @@
         </div>
       </div>
     </header>
+
+    <section class="band band-cream band-tight" id="timeline" data-track-section="Launch timeline">
+      <div class="wrap center">
+        <h2>From the call to <em>day one</em></h2>
+        <p class="subhead">Three dates, in order</p>
+      </div>
+      <ol class="tl">
+        <li class="tl-here" data-tl-slot="0" hidden><b>You are here</b><span>Before the live call</span></li>
+        <li class="tl-step" data-tl-step="1">
+          <div class="tl-when">Thursday 17 December 2026, 8pm to 9pm UK</div>
+          <h3>The live call</h3>
+          <p>The live call, 60 minutes on Zoom.</p>
+        </li>
+        <li class="tl-here" data-tl-slot="1" hidden><b>You are here</b><span>Next: the price deadline</span></li>
+        <li class="tl-step" data-tl-step="2">
+          <div class="tl-when">8:00am UK, Thursday 7 January 2027</div>
+          <h3><span data-before-call>The call-night price ends</span><span data-call-price hidden>The $997 price ends</span><span data-after-deadline hidden>The $997 price has ended</span></h3>
+          <p><span data-before-call>After this, the 4-week taster is $1,497 until the cohort starts.</span><span data-call-price hidden>After this, the 4-week taster is $1,497 until the cohort starts.</span><span data-after-deadline hidden>The 4-week taster is $1,497 until the cohort starts.</span></p>
+        </li>
+        <li class="tl-here" data-tl-slot="2" hidden><b>You are here</b><span>Next: the cohort starts</span></li>
+        <li class="tl-step" data-tl-step="3">
+          <div class="tl-when">Wednesday 13 January 2027</div>
+          <h3>The cohort starts</h3>
+          <p>Week 1 begins, with ten members at most.</p>
+        </li>
+        <li class="tl-here" data-tl-slot="3" hidden><b>You are here</b><span>The cohort has started</span></li>
+      </ol>
+    </section>
 
     <section class="band band-tint" data-track-section="The problem">
       <div class="panel">
@@ -265,6 +294,80 @@
       </div>
     </section>
 
+    <section class="band band-tint" data-track-section="Receipt">
+      <div class="wrap center">
+        <h2>What you get, <em>line by line</em></h2>
+        <p class="subhead">Everything in the 4-week taster</p>
+      </div>
+      <div class="wrap-mid">
+        <table class="receipt">
+          <thead>
+            <tr><th scope="col">Qty</th><th scope="col">Item</th><th scope="col">Status</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>4 weeks</td><td>The One Man Band cohort, a taster of The Team of One Method, starting 13 January 2027</td><td class="ok">Included</td></tr>
+            <tr><td>4</td><td>Teaching calls, one a week, 60 minutes each, live on Zoom</td><td class="ok">Included</td></tr>
+            <tr><td>4</td><td>Work calls, one a week, 60 minutes each, live on Zoom, about your own business</td><td class="ok">Included</td></tr>
+            <tr><td>1</td><td>Seat in a group of ten at most</td><td class="ok">Included</td></tr>
+            <tr><td>1</td><td>Revenue Accelerator community access, with private classes: recordings of every call, and the briefs, check lists and templates from each step</td><td class="ok">Included</td></tr>
+            <tr><td>Set days</td><td>My replies in the Revenue Accelerator community</td><td class="ok">Included</td></tr>
+            <tr><td>1</td><td>Org chart of your business, with you as the boss</td><td class="ok">Included</td></tr>
+            <tr><td>1</td><td>Written offer and shared business brief that every bot reads</td><td class="ok">Included</td></tr>
+            <tr><td>1</td><td>Chief of staff, hired and doing real work</td><td class="ok">Included</td></tr>
+            <tr><td>2</td><td>First hires, each with their week 1 quick wins</td><td class="ok">Included</td></tr>
+            <tr><td>2</td><td>Team Scorecard scores, one on day 1 and one on day 28</td><td class="ok">Included</td></tr>
+            <tr><td>1</td><td>Written plan for your next 4 weeks</td><td class="ok">Included</td></tr>
+          </tbody>
+          <tbody class="receipt-bonus" data-bonus-window hidden>
+            <tr class="receipt-head"><th colspan="3" scope="colgroup">Call-night bonuses: only if you buy on the day of the 17 December call</th></tr>
+            <tr><td>2</td><td>One-to-one calls with me, 1 hour each</td><td class="cond">Included if you buy on the 17 December call</td></tr>
+            <tr><td>1 year</td><td>AI Video Motion community</td><td class="cond">Included if you buy on the 17 December call</td></tr>
+            <tr><td>1 year</td><td><a href="https://www.skool.com/youtube-for-skool-6875/about">YouTube for Skool community</a></td><td class="cond">Included if you buy on the 17 December call</td></tr>
+          </tbody>
+          <tbody class="receipt-not">
+            <tr class="receipt-head"><th colspan="3" scope="colgroup">Not part of the 4-week taster</th></tr>
+            <tr><td>Optional</td><td>Another 4 weeks, weeks 5 to 8. You decide at the end of week 4.</td><td class="opt">Optional</td></tr>
+            <tr><td>Yours</td><td>The AI tools you use. The price covers the cohort, so you need your own accounts.</td><td class="opt">Not included</td></tr>
+          </tbody>
+        </table>
+        <p class="caption" style="margin-top:20px">You keep everything you make, whether or not you carry on.</p>
+      </div>
+    </section>
+
+    <section class="band band-cream" id="what-happens" data-track-section="What happens when you join">
+      <div class="wrap center">
+        <h2>What happens <em>when you join</em></h2>
+        <p class="subhead">From paying today to the end of week 4</p>
+      </div>
+      <ol class="tl tl-journey">
+        <li class="tl-step">
+          <div class="tl-when">Today</div>
+          <h3>You pay</h3>
+          <p>You pay through Stripe, in US dollars, as one payment. Straight after paying, you receive a confirmation and welcome email. It tells you to look out for the call dates, and that all calls will be recorded. Within a few hours, you are registered into the Revenue Accelerator community.</p>
+        </li>
+        <li class="tl-step">
+          <div class="tl-when">Wednesday 13 January 2027</div>
+          <h3>Week 1 starts</h3>
+          <p>Steps 1 to 3, plus your first department hire. You pick your business and write the offer, draw your org chart, write your business brief, hire your chief of staff and take your day 1 score. Both hires get their quick wins this week.</p>
+        </li>
+        <li class="tl-step">
+          <div class="tl-when">Week 2</div>
+          <h3>Staff the remaining seats</h3>
+          <p>Step 4. You use your scorecard to fill the remaining seats, and give each new hire their quick wins.</p>
+        </li>
+        <li class="tl-step">
+          <div class="tl-when">Week 3</div>
+          <h3>Win more customers</h3>
+          <p>Step 5. You run one way of winning customers for a week, with your team doing the work and you checking it.</p>
+        </li>
+        <li class="tl-step">
+          <div class="tl-when">End of week 4</div>
+          <h3>Score again, and plan</h3>
+          <p>A light step 7: your weekly review, your five numbers, what to say no to, your day 28 score and a written plan for the next 4 weeks. You keep everything you made. If you want more, you can add another 4 weeks, weeks 5 to 8, and you decide then.</p>
+        </li>
+      </ol>
+    </section>
+
     <section class="band band-tint" data-track-section="Bonuses" data-bonus-window hidden>
       <div class="wrap center">
         <h2>Bonuses if you buy on the <em>17 December call</em></h2>
@@ -306,6 +409,32 @@
       </div>
     </section>
 
+    <section class="band band-tint" id="attention" data-track-section="Personal attention">
+      <div class="wrap center">
+        <h2>How much of me <em>you get</em></h2>
+        <p class="subhead">Ten members at most, so your work is looked at</p>
+      </div>
+      <div class="wrap-mid">
+        <div class="card-grid">
+          <article class="card">
+            <div class="icon-ph">01</div>
+            <h3>Two live calls a week</h3>
+            <p>A 60-minute teaching call and a 60-minute work call, for 4 weeks. Call dates to be confirmed, and all calls will be recorded.</p>
+          </article>
+          <article class="card">
+            <div class="icon-ph">02</div>
+            <h3>Your work is looked at</h3>
+            <p>On the work call you bring what you have done in your own business, and I work through it with you. I review all members' bots on the call.</p>
+          </article>
+          <article class="card">
+            <div class="icon-ph">03</div>
+            <h3>Replies between calls</h3>
+            <p>I reply every day in the Revenue Accelerator community.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="band band-tint" data-track-section="Who it's for">
       <div class="wrap center">
         <h2>This is a fit if you run a business, or are <em>starting one</em></h2>
@@ -334,6 +463,42 @@
         <p class="cta-kicker">If that sounds like you, come and join us.</p>
         <a class="btn" href="#pricing">Yes, this is for me <span class="arrow">&rarr;</span></a>
         <p class="cta-note">The cohort starts on 13 January 2027. Do the work, and it's risk-free.</p>
+      </div>
+    </section>
+
+    <section class="band band-cream" id="promise" data-track-section="Promise">
+      <div class="wrap center">
+        <h2>What I promise, and <em>what I can't</em></h2>
+      </div>
+      <div class="who-card">
+        <div class="who-col yes">
+          <h3>What I promise</h3>
+          <ul>
+            <li>Live access to me: two calls a week for 4 weeks, in a group of ten at most.</li>
+            <li>A clear order to follow, so you always know what to do first and what to do next.</li>
+            <li>Your own business on the table at every work call, not a case study.</li>
+            <li>A Team Scorecard on day 1 and day 28, so you can see for yourself how far you have come.</li>
+            <li>That you keep everything you make, whether or not you carry on.</li>
+          </ul>
+        </div>
+        <div class="who-col no">
+          <h3>What I can't promise</h3>
+          <ul>
+            <li>An income figure, or any other results figure. There isn't one on this page because I won't make one up. Results depend on the work you put in.</li>
+            <li>That a bot will talk to customers, publish a video or send a sales email for you. You keep every send, post and publish in your own hands.</li>
+            <li>A done-for-you service. This is a cohort you work, with help.</li>
+            <li>That it suits everyone. If you want a course to work through alone with no live calls, this is not that.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-tint band-tight" id="why-same-day" data-track-section="Why everyone starts together">
+      <div class="wrap-prose">
+        <h2 class="center">Why everyone starts <em>together</em></h2>
+        <div class="prose" style="margin-top:28px">
+          <p>The cohort starts on Wednesday 13 January 2027, and everyone begins on the same day. Each week builds on the one before, so nobody joins halfway and falls behind, and every work call has the whole group on the same step. That is why the cart stays open until the start, and not after it.</p>
+        </div>
       </div>
     </section>
 
@@ -410,6 +575,30 @@
         <details>
           <summary>I'm not technical</summary>
           <p>You do not need to be. If you can explain a job to a person, such as research, content or admin, you can brief a bot for it.</p>
+        </details>
+        <details>
+          <summary>Are there any costs after I join?</summary>
+          <p>The price covers the cohort, not the AI tools, so you will need your own accounts for the tools you use. The method works with whatever assistant you already use, and I will not ask you to install a stack of new tools. The extra 4 weeks is optional, and you decide at the end of week 4.</p>
+        </details>
+        <details>
+          <summary>I tried AI and got generic answers</summary>
+          <p>That usually happens when AI is used as a chat window, with a fresh question each time and no real job to do. Here you build a team with a business brief, give each member a named job, and check their work.</p>
+        </details>
+        <details>
+          <summary>My business is not like the others in the group</summary>
+          <p>That is expected. Ten members will have different businesses, so each person picks the areas that matter to them. On the work calls we use your own business, not a template.</p>
+        </details>
+        <details>
+          <summary>I'm just starting out. Is this for me?</summary>
+          <p>Yes. In step 2 you take a short fork. If you are starting out, you write the offer for the business you want to build. If you already have a business, you test your current offer and fix the weakest part. After that, everyone follows the same path.</p>
+        </details>
+        <details>
+          <summary>What is the Team Scorecard?</summary>
+          <p>It is a simple score for each seat on your org chart. You score on day 1 and again on day 28. It shows your three biggest gaps and a build order, and it is your proof that you did the work.</p>
+        </details>
+        <details>
+          <summary>Why does everyone start on the same day?</summary>
+          <p>Each week builds on the one before. Starting together means nobody falls behind, and every work call has the whole group on the same step.</p>
         </details>
         <details>
           <summary>Can a bot make phone calls for me?</summary>
