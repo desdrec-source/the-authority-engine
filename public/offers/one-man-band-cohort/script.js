@@ -36,13 +36,15 @@
     return Date.now();
   }
 
+  // The call on 17 December 2026 has happened, so the before-call state is never shown.
+  // A visitor whose device clock is set before the call sees the $997 price instead.
   function beforeCall() {
-    return now() < CALL_START;
+    return false;
   }
 
   function callPriceOpen() {
     var t = now();
-    return t >= CALL_START && t < PRICE_RETURN;
+    return t < PRICE_RETURN;
   }
 
   function afterDeadline() {
@@ -140,7 +142,6 @@
 
   function timelineSlot() {
     var t = now();
-    if (t < CALL_START) return 0;
     if (t < PRICE_RETURN) return 1;
     if (t < COHORT_START) return 2;
     return 3;
