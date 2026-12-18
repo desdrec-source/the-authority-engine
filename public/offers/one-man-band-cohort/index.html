@@ -13,6 +13,38 @@
     [data-bonus-window][hidden],
     [data-tl-slot][hidden] { display: none !important; }
   </style>
+  <style>
+    /* Lynn testimonial: matches the existing panel and card styles */
+    .lynn-panel { padding-top: 56px; }
+    .lynn-panel h2 { margin-bottom: 28px; }
+    .lynn-quote { margin: 0 auto; max-width: 720px; text-align: left; }
+    .lynn-quote blockquote {
+      margin: 0;
+      padding: 4px 0 4px 24px;
+      border-left: 4px solid var(--orange);
+    }
+    .lynn-quote blockquote p { margin: 0; font-size: 19px; line-height: 1.75; color: var(--ink); }
+    .lynn-quote figcaption { margin-top: 18px; padding-left: 28px; font-size: 16px; color: var(--muted); }
+    .lynn-quote figcaption strong { font-family: var(--font-display); color: var(--ink); font-size: 17px; }
+    .lynn-video { margin: 0 auto 36px; max-width: 800px; }
+    .lynn-video video {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      background: #000;
+      border-radius: 12px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18);
+    }
+    @media (max-width: 640px) {
+      .lynn-panel { padding-top: 32px; }
+      .lynn-quote blockquote { padding-left: 16px; }
+      .lynn-quote blockquote p { font-size: 17px; }
+      .lynn-quote figcaption { padding-left: 20px; }
+      .lynn-video { margin-bottom: 24px; }
+      .lynn-video video { border-radius: 8px; }
+    }
+  </style>
 </head>
 <body>
   <header class="nav">
@@ -484,7 +516,7 @@
         <div class="who-col no">
           <h3>What I can't promise</h3>
           <ul>
-            <li>An income figure, or any other results figure. There isn't one on this page because I won't make one up. Results depend on the work you put in.</li>
+            <li>An income figure, or any other results figure. I won't make one up. Results depend on the work you put in.</li>
             <li>That a bot will talk to customers, publish a video or send a sales email for you. You keep every send, post and publish in your own hands.</li>
             <li>A done-for-you service. This is a cohort you work, with help.</li>
             <li>That it suits everyone. If you want a course to work through alone with no live calls, this is not that.</li>
@@ -499,6 +531,24 @@
         <div class="prose" style="margin-top:28px">
           <p>The cohort starts on Wednesday 13 January 2027, and everyone begins on the same day. Each week builds on the one before, so nobody joins halfway and falls behind, and every work call has the whole group on the same step. That is why the cart stays open until the start, and not after it.</p>
         </div>
+      </div>
+    </section>
+
+    <section class="band band-cream" id="lynn-testimonial" data-track-section="Lynn testimonial">
+      <div class="panel lynn-panel">
+        <h2 class="center">In Lynn's <em>words</em></h2>
+        <div class="lynn-video">
+          <video controls preload="metadata" playsinline width="1280" height="720" poster="/offers/one-man-band-cohort/video/lynn-testimonial-poster.jpg" aria-label="Lynn's testimonial video">
+            <source src="/offers/one-man-band-cohort/video/lynn-testimonial.mp4" type="video/mp4">
+            Your browser cannot play this video. <a href="/offers/one-man-band-cohort/video/lynn-testimonial.mp4">Watch Lynn's testimonial video</a>.
+          </video>
+        </div>
+        <figure class="lynn-quote">
+          <blockquote>
+            <p>&ldquo;I am so happy I joined Des's course because I was listening to Des talk and everything and then it clicked. &hellip; I went to a friend who &hellip; makes funnels and websites &hellip; and it was $14,000 for her to make the entire funnel &hellip; And then Des taught me how to do it. &hellip; I've never built a funnel in my life. &hellip; I've got, like, 52 bots now. &hellip; It's literally taken 30 hours a week off between my schedule and my VA. &hellip; This is the website I've always wanted, but never had the money to build. &hellip; I would say, join the cohort. It &hellip; will pay you back in spades.&rdquo;</p>
+          </blockquote>
+          <figcaption><strong>Lynn</strong>, Ghostwriter &amp; Self-Publisher</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -657,7 +707,7 @@
       </div>
     </div>
     <div class="footer-right">
-      Results depend on the work you put in. Nothing on this page is a promise. Real testimonials and figures will only appear once they have been supplied.
+      Results depend on the work you put in. Nothing on this page is a promise.
     </div>
     <p class="footer-disclaimer">The Authority Engine is not affiliated with, endorsed by or sponsored by Facebook, Meta or Eventbrite. Those names belong to their owners.</p>
   </footer>
