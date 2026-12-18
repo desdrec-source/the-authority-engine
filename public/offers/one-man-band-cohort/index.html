@@ -45,6 +45,23 @@
       .lynn-video video { border-radius: 8px; }
     }
   </style>
+  <style>
+    /* VSL 2 offer video: same player styling as Lynn's testimonial video */
+    .vsl2-band { padding-top: 0; }
+    .vsl2-video { margin: 0 auto; max-width: 880px; }
+    .vsl2-video video {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      background: #000;
+      border-radius: 12px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18);
+    }
+    @media (max-width: 640px) {
+      .vsl2-video video { border-radius: 8px; }
+    }
+  </style>
 </head>
 <body>
   <header class="nav">
@@ -76,6 +93,17 @@
         </div>
       </div>
     </header>
+
+    <section class="band band-cream band-tight vsl2-band" id="offer-video" data-track-section="Offer video">
+      <div class="wrap">
+        <div class="vsl2-video">
+          <video controls preload="metadata" playsinline width="1280" height="720" poster="/offers/one-man-band-cohort/video/vsl2-offer-poster.jpg" aria-label="The One Man Band Cohort video from Des">
+            <source src="/offers/one-man-band-cohort/video/vsl2-offer.mp4" type="video/mp4">
+            Your browser cannot play this video. <a href="/offers/one-man-band-cohort/video/vsl2-offer.mp4">Watch The One Man Band Cohort video</a>.
+          </video>
+        </div>
+      </div>
+    </section>
 
     <section class="band band-cream band-tight" id="timeline" data-track-section="Launch timeline">
       <div class="wrap center">
