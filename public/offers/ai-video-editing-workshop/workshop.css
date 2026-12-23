@@ -1,0 +1,72 @@
+/* AI Video Editing Workshop draft: small additions on top of the cohort style.css.
+   Draft markers are for Des's review only and must be removed before publishing. */
+.draft-flag {
+  display: inline-block;
+  margin: 0 0 14px;
+  padding: 4px 12px;
+  border: 1px dashed var(--orange);
+  border-radius: var(--r-pill);
+  background: var(--orange-tint);
+  color: var(--orange-deep);
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 1.4;
+}
+.band-dark .draft-flag { background: transparent; color: #FFB37A; border-color: #FFB37A; }
+.draft-banner {
+  background: #FFF4D6;
+  color: #5A4300;
+  border-bottom: 1px solid #E8D59A;
+  font-size: 13.5px;
+  line-height: 1.5;
+  text-align: center;
+  padding: 8px 16px;
+}
+body.is-checkout .draft-banner { background: #FFF4D6; }
+.ph {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.9em;
+  background: #FFF4D6;
+  color: #5A4300;
+  padding: 0 4px;
+  border-radius: 4px;
+}
+.fact-list { list-style: none; margin: 24px auto 0; padding: 0; max-width: 720px; text-align: left; }
+.fact-list li { position: relative; padding: 10px 0 10px 30px; border-bottom: 1px solid var(--line); font-size: 18px; line-height: 1.6; }
+.fact-list li:last-child { border-bottom: 0; }
+.fact-list li::before { content: "\2713"; position: absolute; left: 0; color: var(--yes); font-weight: 700; }
+.fact-list.no li::before { content: "\2717"; color: var(--no); }
+.price-routes { max-width: 880px; margin: 28px auto 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; text-align: left; }
+.price-routes .card .route-price { font-family: var(--font-display); font-size: 34px; font-weight: 700; margin: 4px 0 6px; color: var(--ink); }
+.built-list-left { margin-top: 20px; }
+.funnel-hero { padding-top: 56px; padding-bottom: 24px; }
+.funnel-hero h1 { max-width: 880px; margin-left: auto; margin-right: auto; }
+.funnel-box { margin-top: 8px; }
+.funnel-box .price { margin-bottom: 4px; }
+.decline { display: inline-block; margin-top: 22px; font-size: 17px; color: #D6D6D6; text-decoration: underline; }
+.decline:hover { color: #fff; }
+.funnel-steps { margin: 0 auto 8px; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); font-family: var(--font-display); font-weight: 700; }
+.checkout-note { margin-top: 14px; padding: 12px 14px; background: var(--orange-tint); border-radius: 12px; font-size: 14px; line-height: 1.55; color: var(--ink); }
+@media (max-width: 760px) {
+  .price-routes { grid-template-columns: 1fr; }
+  .funnel-hero { padding-top: 32px; }
+}
+
+/* Choice page before payment (23 Dec 2026) */
+.choice-grid { max-width: 980px; margin: 8px auto 0; padding: 0 20px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; align-items: stretch; }
+.choice-grid .choice-card { margin: 0; max-width: none; display: flex; flex-direction: column; }
+.choice-grid .choice-card .btn { margin-top: auto; }
+.choice-grid .btn.btn-secondary { background: transparent; color: var(--ink); border: 2px solid var(--ink); text-decoration: none; }
+@media (max-width: 760px) { .choice-grid { grid-template-columns: 1fr; } }
+
+/* Green buy buttons (Des, 23 Dec 2026): green signals "go" and stands out from the site's orange */
+.btn, .btn-on-dark, .price-box a.btn { background: #1A9B55; color: #fff; text-decoration: none; }
+.btn:not(.btn-secondary):hover, .btn:not(.btn-secondary):focus-visible {
+  background: #22C55E;
+  filter: none;
+  box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.28), 0 0 26px 6px rgba(34, 197, 94, 0.6);
+  transform: translateY(-1px);
+}
